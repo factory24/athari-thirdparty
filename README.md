@@ -1,5 +1,10 @@
 # Athari ThirdParty Wrappers
 
+> **Deprecated for new services.** These packages now live in
+> [`github.com/factory24/factory24-go`](https://github.com/factory24/factory24-go) under `integrations/` (import
+> `github.com/factory24/factory24-go/integrations/<pkg>` instead of `github.com/factory24/athari-thirdparty/<pkg>`). This
+> module stays readable and tagged for its existing consumers; new fixes land in factory24-go.
+
 `athari-thirdparty` is a collection of centralized wrappers and clients for third-party services used within the Flow ecosystem. It simplifies integration with external platforms by providing idiomatic Go interfaces and standardizing configuration.
 
 ## Installation
